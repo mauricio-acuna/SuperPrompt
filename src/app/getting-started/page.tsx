@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Zap, BookOpen, Code, Users } from 'lucide-react';
+import { ArrowRight, Zap, BookOpen, Code, Users, Brain, Wrench, GraduationCap } from 'lucide-react';
 
 export default function GettingStartedPage() {
   const quickLinks = [
@@ -23,6 +23,27 @@ export default function GettingStartedPage() {
       href: '/getting-started/first-prompt',
       icon: BookOpen,
       color: 'text-purple-600 bg-purple-100 dark:bg-purple-900/20',
+    },
+    {
+      title: 'Technical Foundations',
+      description: 'Mathematical foundations and scientific rigor behind SuperPrompt',
+      href: '/getting-started/technical-foundations',
+      icon: Brain,
+      color: 'text-indigo-600 bg-indigo-100 dark:bg-indigo-900/20',
+    },
+    {
+      title: 'Implementation Guide',
+      description: 'See real code examples comparing traditional vs optimized approaches',
+      href: '/getting-started/implementation',
+      icon: Wrench,
+      color: 'text-cyan-600 bg-cyan-100 dark:bg-cyan-900/20',
+    },
+    {
+      title: 'Research & Papers',
+      description: 'Scientific papers and academic research backing our methodologies',
+      href: '/getting-started/research',
+      icon: GraduationCap,
+      color: 'text-emerald-600 bg-emerald-100 dark:bg-emerald-900/20',
     },
     {
       title: 'Join the Community',
