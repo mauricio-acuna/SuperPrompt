@@ -4,20 +4,20 @@
 
 ![SuperPrompt Logo](./public/images/logo.png)
 
-**The Ultimate Platform for Professional AI-Powered Software Development**
+**Static documentation platform prototype for AI-assisted software development**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Next.js](https://img.shields.io/badge/Next.js-14+-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3+-38B2AC)](https://tailwindcss.com/)
 
-[🚀 Live Demo](https://superprompt.dev) • [📚 Documentation](https://docs.superprompt.dev) • [🤝 Contribute](./CONTRIBUTING.md)
+[🤝 Contribute](./CONTRIBUTING.md) • Demo and external documentation links require verification.
 
 </div>
 
 ## 🎯 Overview
 
-**SuperPrompt** is a world-class static documentation platform that revolutionizes how developers interact with AI agents for software development. Inspired by the excellence of Angular Framework documentation, this platform provides optimized prompts, pre-built contexts, and proven methodologies that eliminate repetitive configuration and maximize development efficiency.
+**SuperPrompt** is a static documentation platform prototype for prompts, project contexts and development workflows. The repository does not claim independent production usage or market leadership.
 
 ### ✨ Key Features
 
@@ -83,7 +83,7 @@ SuperPromptDEV/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mauricio-acuna/SuperPrompt.git
+   git clone https://github.com/mauricio-acuna-labs/SuperPrompt.git
    cd SuperPrompt
    ```
 
@@ -316,10 +316,10 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 ## 🔗 Links
 
-- **Repository**: https://github.com/mauricio-acuna/SuperPrompt.git
+- **Repository**: https://github.com/mauricio-acuna-labs/SuperPrompt.git
 - **Documentation**: https://docs.superprompt.dev
 - **Community**: [Discord](#) | [Twitter](#)
-- **Support**: [GitHub Issues](https://github.com/mauricio-acuna/SuperPrompt/issues)
+- **Support**: [GitHub Issues](https://github.com/mauricio-acuna-labs/SuperPrompt/issues)
 
 ## 🙏 Acknowledgments
 
@@ -335,6 +335,6 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 **Built with ❤️ by the SuperPrompt Community**
 
-[⭐ Star us on GitHub](https://github.com/mauricio-acuna/SuperPrompt) • [🐛 Report Bug](https://github.com/mauricio-acuna/SuperPrompt/issues) • [💡 Request Feature](https://github.com/mauricio-acuna/SuperPrompt/issues)
+[⭐ Star us on GitHub](https://github.com/mauricio-acuna-labs/SuperPrompt) • [🐛 Report Bug](https://github.com/mauricio-acuna-labs/SuperPrompt/issues) • [💡 Request Feature](https://github.com/mauricio-acuna-labs/SuperPrompt/issues)
 
 </div>

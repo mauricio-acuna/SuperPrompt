@@ -11,7 +11,7 @@ export function QuickStart() {
         <div className="max-w-4xl mx-auto">
           <div className="bg-gray-900 rounded-lg p-6 text-green-400 font-mono text-sm">
             <div className="mb-2"># Clone the repository</div>
-            <div className="mb-2">git clone https://github.com/mauricio-acuna/SuperPrompt.git</div>
+            <div className="mb-2">git clone https://github.com/mauricio-acuna-labs/SuperPrompt.git</div>
             <div className="mb-2"></div>
             <div className="mb-2"># Install dependencies</div>
             <div className="mb-2">npm install</div>

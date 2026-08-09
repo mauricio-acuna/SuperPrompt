@@ -7,7 +7,7 @@ export const siteConfig = {
   ogImage: 'https://superprompt.dev/og.jpg',
   links: {
     twitter: 'https://twitter.com/superprompt',
-    github: 'https://github.com/mauricio-acuna/SuperPrompt',
+    github: 'https://github.com/mauricio-acuna-labs/SuperPrompt',
     discord: 'https://discord.gg/superprompt',
   },
 };

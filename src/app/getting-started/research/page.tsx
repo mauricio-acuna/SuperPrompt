@@ -385,7 +385,7 @@ export default function ResearchPage() {
   title={SuperPrompt: Mathematically-Optimized AI Development Prompts},
   author={SuperPrompt Team},
   year={2024},
-  howpublished={\\url{https://github.com/mauricio-acuna/SuperPrompt}},
+  howpublished={\\url{https://github.com/mauricio-acuna-labs/SuperPrompt}},
   note={Open-source prompt library with scientific foundations}
 }`}
             </pre>
