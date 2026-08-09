@@ -3,7 +3,7 @@
 
 ### Versión: 1.0
 ### Fecha: 8 de Septiembre, 2025
-### Repositorio: https://github.com/mauricio-acuna/SuperPrompt.git
+### Repositorio: https://github.com/mauricio-acuna-labs/SuperPrompt.git
 
 ---
 
@@ -344,7 +344,7 @@ MAJOR.MINOR.PATCH-LABEL
 - **Community Manager**: [Definir]
 
 ### Repository Information
-- **Main Repository**: https://github.com/mauricio-acuna/SuperPrompt.git
+- **Main Repository**: https://github.com/mauricio-acuna-labs/SuperPrompt.git
 - **Documentation Site**: [TBD]
 - **Community Discord**: [TBD]
 
